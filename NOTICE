@@ -1,0 +1,5 @@
+go-pcre includes Unicode property tables generated from PCRE2 10.47 by
+scripts/pcre_genprops.py. PCRE2 is Copyright (c) 1997-2007 University of
+Cambridge and Copyright (c) 2007-2024 Philip Hazel, licensed under
+BSD-3-Clause WITH PCRE2-exception. The full PCRE2 notice and licence are in
+LICENSES/PCRE2-LICENSE.md.
